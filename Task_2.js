@@ -6,7 +6,7 @@ const b =prompt("Enter B");
 const valueA = parseInt(a);
 const valueB = parseInt(b);
 
-//substraction
+//subtraction
 const output = valueA - valueB;
 
 console.log(output);
