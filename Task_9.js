@@ -4,7 +4,7 @@ const num =prompt("Enter number");
 //convert input to numeric value
 const x = parseInt(num);
 
-//squre of the value
+//square of the value
 const output =  x ** 2 ;
 
 console.log(output);
