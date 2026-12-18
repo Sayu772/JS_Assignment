@@ -7,6 +7,6 @@ const valueA = parseInt(width);
 const valueB = parseInt(height);
 
 //Rectangle Area
-const output = (valueA * valueB) / 2;
+const output = valueA * valueB;
 
 console.log(output);
