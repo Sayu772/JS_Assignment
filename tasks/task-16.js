@@ -5,6 +5,6 @@ const num = prompt("Enter the number");
 const age = parseInt(num);
 
 //check age eligibility
-const output = age > 10 && age < 100;
+const grade = age > 10 && age < 100;
 
-console.log(output);
+console.log(grade);

@@ -10,13 +10,13 @@ let output;
 
 //find the largest number
 if (valueA === valueB) {
-    output = "Both numbers are equal";
+    grade = "Both numbers are equal";
 } else {
     if (valueA > valueB) {
-        output = valueA;
+        grade = valueA;
     } else {
-        output = valueB;
+        grade = valueB;
     }
 }
 
-console.log(output);
+console.log(grade);

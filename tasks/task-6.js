@@ -9,4 +9,4 @@ const valueB = parseInt(height);
 //Rectangle Area
 const output = valueA * valueB;
 
-console.log(output);
+console.log(grade);

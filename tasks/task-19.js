@@ -7,4 +7,4 @@ const num = parseInt(number);
 //Check if the number is positive or negative
 const output = (num >= 0) ? "Positive" : "Negative";
 
-console.log(output);
+console.log(grade);

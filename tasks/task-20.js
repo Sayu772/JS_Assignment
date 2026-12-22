@@ -5,6 +5,6 @@ const number = prompt("Enter the number");
 const num = parseInt(number);
 
 //Check if the number is even or odd
-const output = (num % 2 === 0) ? "Even": "Odd";
+const output = (num % 2 === 0) ? "Even" : "Odd";
 
-console.log(output);
+console.log(grade);

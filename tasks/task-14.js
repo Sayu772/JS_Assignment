@@ -9,4 +9,4 @@ const valueB = parseInt(b);
 //compare
 const output = valueA > valueB;
 
-console.log(output);
+console.log(grade);
