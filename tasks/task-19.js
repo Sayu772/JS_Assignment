@@ -4,13 +4,7 @@ const number = prompt("Enter the number");
 //convert input to numeric value
 const num = parseInt(number);
 
-let output;
-
 //Check if the number is positive or negative
-if (num >= 0) {
-    output = "Positive";
-} else {
-    output = "Negative";
-}
+const output = (num >= 0) ? "Positive" : "Negative";
 
 console.log(output);
