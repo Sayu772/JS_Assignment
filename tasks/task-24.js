@@ -1,7 +1,7 @@
-//input string values
+//input string value
 const day = prompt("Enter the day");
 
-//convert inputs to numeric values
+//convert input to numeric value
 const dayValue = parseInt(day);
 
 let output;

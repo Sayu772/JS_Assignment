@@ -1,7 +1,7 @@
-//input string values
+//input string value
 const marks = prompt("Enter Marks");
 
-//convert inputs to numeric values
+//convert input to numeric value
 const numericMarks = parseInt(marks);
 
 let grade;

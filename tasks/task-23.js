@@ -1,7 +1,7 @@
-//input string values
+//input string value
 const age = prompt("Enter the age");
 
-//convert inputs to numeric values
+//convert input to numeric value
 const numericAge = parseInt(age);
 
 let output;
