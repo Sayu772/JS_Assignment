@@ -6,6 +6,7 @@ const num = parseInt(number);
 
 let output;
 
+//Check if the number is positive or negative
 if (num >= 0) {
     output = "Positive";
 } else {
