@@ -9,12 +9,14 @@ const valueB = parseInt(b);
 let output;
 
 //find the largest number
-if (valueA > valueB) {
-    output = valueA;
-} else if (valueA < valueB) {
-    output = valueB;
-} else {
+if (valueA === valueB) {
     output = "Both numbers are equal";
+} else {
+    if (valueA > valueB) {
+        output = valueA;
+    } else {
+        output = valueB;
+    }
 }
 
 console.log(output);
