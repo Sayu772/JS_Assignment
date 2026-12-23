@@ -9,6 +9,7 @@ input {
     padding: 10px;
     width: 200px;
     font-size: 16px;
+    text-align: center;
 }
 
 button {
@@ -22,4 +23,5 @@ button {
 
 #output {
     background-color: silver;
+    border: 2px solid darkgrey;
 }
