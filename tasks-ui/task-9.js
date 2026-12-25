@@ -3,7 +3,7 @@ const inputElementNum = document.getElementById("num")
 const outputElement = document.getElementById("output")
 
 function getSquare() {
-    // convert inputs to numeric values
+    // convert input to numeric value
     const number = parseInt(inputElementNum.value);
     //square
     const valueOutput = number ** 2;
