@@ -7,7 +7,7 @@ function getDefference() {
     // convert inputs to numeric values
     const valueA = parseInt(inputElementA.value);
     const valueB = parseInt(inputElementB.value);
-    //addition
+    //Substraction
     const valueOutput = valueA - valueB;
     // set output value on element
     outputElement.value = valueOutput
