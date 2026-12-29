@@ -2,14 +2,14 @@
 const age = prompt("Enter the age");
 
 //convert input to numeric value
-const numericAge = parseInt(age);
+const AgeValue = parseInt(age);
 
 let output;
 
 //Check voting eligibility
-if(numericAge>=18 && numericAge<=120){
+if (AgeValue >= 18 && AgeValue <= 120) {
     output = "Eligible to vote";
-}else{
+} else {
     output = "Not eligible to vote";
 }
 
