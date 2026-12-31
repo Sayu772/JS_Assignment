@@ -4,7 +4,7 @@ const inputElementIsMember = document.getElementById("isMember");
 const outputElement = document.getElementById("output");
 
 function getResult() {
-    // convert input to numeric value
+    // convert input into numeric value
     const ageValue = parseInt(inputElementAge.value);
 
     const isMember = inputElementIsMember.value;
